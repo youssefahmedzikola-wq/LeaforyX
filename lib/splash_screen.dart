@@ -50,7 +50,7 @@ class _SplashScreenState extends State<SplashScreen> {
                 width: 150,
                 child: Image.asset(AppConstants.splashScreenImage),
               ),
-              const LinearProgressIndicator(
+              LinearProgressIndicator(
                 color: AppConstants.primaryColor,
                 backgroundColor: Colors.transparent,
               ),
